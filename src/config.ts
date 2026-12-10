@@ -60,10 +60,11 @@ export const invitation: InvitationConfig = {
   contactWhatsApp: '', 
   audioUrl: '/audio/christmas-bells.mp3',
   agenda: [
-    { time: '19.00', title: 'Penyambutan & Pembukaan Ibadah', description: 'Tamu dan jemaat diharapkan datang tepat waktu.' },
-    { time: '19.30', title: 'Ibadah Natal', description: 'Pujian, doa, dan pemberitaan firman.' },
-    { time: '20.00', title: 'Persembahan Pujian Dari Jemaat', description: 'Persembahan Pujian dan Penampilan dari jemaat GKNI.' },
-    { time: '20.30', title: 'Perayaan Natal', description: 'Pemberian Kenangan, Doorprize, Ramah Tamah dan Kesaksian.' },
-    { time: '21.00', title: 'Ibadah Selesai', description: 'Penutupan ibadah dan ucapan terima kasih.' },
+    { time: '19.00', title: 'Pembukaan', description: 'Tamu dan jemaat diharapkan datang tepat waktu.' },
+    { time: '19.30', title: 'Sambutan - Sambutan', description: 'Panitia / pembicara memberi sambutan untuk mengawali acara kepada jemaat dan tamu.' },
+    { time: '20.00', title: 'Ibadah Natal', description: 'Pujian, doa, dan pemberitaan firman.' },
+    { time: '20.30', title: 'Perayaan Natal', description: 'Persembahan Pujian dan Penampilan dari jemaat GKNI, pemberian Kenangan, Doorprize, Ramah Tamah dan Kesaksian.' },
+    { time: '21.00', title: 'Istrahat', description: 'Istrahat sebelum penutupan acara.' },
+    { time: '21.30', title: 'Penutup', description: 'Penutupan ibadah dan ucapan terima kasih.' },
   ],
 }

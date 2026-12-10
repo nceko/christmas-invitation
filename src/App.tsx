@@ -119,7 +119,7 @@ function Details() {
 
 function Agenda() {
   return <section className="agenda section-pad" id="rundown" aria-labelledby="agenda-title">
-    <div className="content-wide agenda-layout"><div className="agenda-intro"><Badge light>CHRISTMAS NIGHT</Badge><h2 id="agenda-title">Malam Penuh <em>Sukacita</em></h2><p>Setiap momen menjadi kesempatan untuk bersyukur, berbagi kasih, dan merayakan Natal bersama.</p><div className="agenda-decor">✦ &nbsp; JOY &nbsp; ✦ &nbsp; HOPE &nbsp; ✦ &nbsp; LOVE</div></div><div className="timeline">{event.agenda.map((item, i) => <div className="timeline-item" key={`${i}-${item.time}`}><span className="timeline-count">{String(i+1).padStart(2,'0')}</span><div><time>{item.time} {dateParts(event.startsAt).tzLabel}</time><h3>{item.title}</h3><p>{item.description}</p></div></div>)}</div></div>
+    <div className="content-wide agenda-layout"><div className="agenda-intro"><Badge light>CHRISTMAS NIGHT</Badge><h2 id="agenda-title">Malam Penuh <em>Sukacita</em></h2><p>Setiap momen menjadi kesempatan untuk bersyukur, berbagi kasih, dan merayakan Natal bersama.</p><div className="agenda-decor">✦ &nbsp; JOY &nbsp; ✦ &nbsp; HOPE &nbsp; ✦ &nbsp; LOVE</div></div><div className="timeline">{event.agenda.map((item, i) => <div className="timeline-item" key={`${i}-${item.time}`}><span className="timeline-count">{String(i+1).padStart(2,'0')}</span><div><h3>{item.title}</h3><p>{item.description}</p></div></div>)}</div></div>
   </section>
 }
 
