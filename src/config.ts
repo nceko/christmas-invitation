@@ -64,7 +64,7 @@ export const invitation: InvitationConfig = {
     { time: '19.30', title: 'Sambutan - Sambutan', description: 'Panitia / pembicara memberi sambutan untuk mengawali acara kepada jemaat dan tamu.' },
     { time: '20.00', title: 'Ibadah Natal', description: 'Pujian, doa, dan pemberitaan firman.' },
     { time: '20.30', title: 'Perayaan Natal', description: 'Persembahan Pujian dan Penampilan dari jemaat GKNI, pemberian Kenangan, Doorprize, Ramah Tamah dan Kesaksian.' },
-    { time: '21.00', title: 'Istrahat', description: 'Istrahat sebelum penutupan acara.' },
+    { time: '21.00', title: 'Istirahat', description: 'Istirahat sebelum penutupan acara.' },
     { time: '21.30', title: 'Penutup', description: 'Penutupan ibadah dan ucapan terima kasih.' },
   ],
 }
